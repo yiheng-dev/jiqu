@@ -44,7 +44,6 @@ build/
 application-local.yml
 application-local.yaml
 
-CLAUDE.md
 
 ### Frontend ###
 node_modules/
